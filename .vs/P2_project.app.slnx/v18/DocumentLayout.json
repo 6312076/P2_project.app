@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|c:\\users\\dvdco\\source\\repos\\p2_project.app\\timestamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|solutionrelative:timestamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|c:\\users\\dvdco\\source\\repos\\p2_project.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|c:\\users\\dvdco\\source\\repos\\p2_project.app\\payroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|solutionrelative:payroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|c:\\users\\dvdco\\source\\repos\\p2_project.app\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27880F5E-8AD7-1894-4891-73ED3D3BED2B}|P2_project.app.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TimeStamp.cs",
+              "DocumentMoniker": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\TimeStamp.cs",
+              "RelativeDocumentMoniker": "TimeStamp.cs",
+              "ToolTip": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\TimeStamp.cs",
+              "RelativeToolTip": "TimeStamp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T18:52:31.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Payroll.cs",
+              "DocumentMoniker": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Payroll.cs",
+              "RelativeDocumentMoniker": "Payroll.cs",
+              "ToolTip": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Payroll.cs",
+              "RelativeToolTip": "Payroll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMwAAABGAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T18:52:18.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T18:51:56.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dvdco\\source\\repos\\P2_project.app\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T18:48:37.439Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

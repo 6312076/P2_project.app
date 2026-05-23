@@ -1,0 +1,19 @@
+Report: Sort Employee List By Pay Descending
+Created by David Coulombe (6312076) on 5/23/2026
+
+Emp # Last Name           First Name      Time Worked  Hourly Wage          Pay
+----- ------------------- --------------- ------------ ----------- ------------
+1964  Valentina           Tereshkova      33:11:00          $77.77    $2,580.67
+1885  Hugo                Boss            25:29:00          $65.50    $1,669.16
+5342  Peters              Peter           35:42:00          $16.00      $571.20
+1121  Smith               Brian           18:14:00          $17.75      $323.64
+4231  White               Allan           13:56:00          $19.00      $264.73
+8343  Jones               Nora            14:45:00          $15.00      $221.25
+2745  Brown               Jane            13:43:00          $15.50      $212.61
+2002  Clark               Mary            11:58:00          $14.60      $174.71
+9223  Edwards             Kim             06:00:00          $18.00      $108.00
+2341  Young               Ann             02:11:00          $21.88       $47.77
+5566  Moss                Mike            01:00:00          $13.45       $13.45
+
+Total Time Worked: 176:09:00
+Total Pay: $6,187.19

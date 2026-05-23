@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="employees.csv" />
+    <None Remove="employeesHours.csv" />
+    <None Remove="LargeEmployees.csv" />
+    <None Remove="LargeEmployeesHours.csv" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="employees.csv" />
+    <Content Include="employeesHours.csv" />
+    <Content Include="LargeEmployees.csv" />
+    <Content Include="LargeEmployeesHours.csv" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,34 @@
+Report [Large]: Sort Employee List By First Name Descending
+Created by David Coulombe (6312076) on 5/23/2026
+
+Emp # Last Name           First Name      Time Worked  Hourly Wage          Pay
+----- ------------------- --------------- ------------ ----------- ------------
+6118  Strange             Yee             183:19:28         $33.60    $6,159.70
+1336  Burk                Windy           181:17:44         $19.44    $3,524.39
+2815  Logsdon             Valentine       207:54:33         $86.80   $18,046.52
+9256  Dorman              Tatyana         119:36:10         $97.44   $11,654.09
+4044  Conti               Sook            301:56:29         $24.01    $7,249.61
+4560  Michael             Sondra          292:42:27         $43.22   $12,650.82
+8282  Mercado             Sherril         137:03:14         $31.96    $4,380.24
+3300  Casey               Shemeka         218:07:50         $89.07   $19,428.89
+6136  Hargrove            Shawn           231:19:42         $21.26    $4,918.04
+4870  Timm                Raleigh         158:16:38         $82.55   $13,065.78
+4963  Freeland            Merrill         77:52:00          $45.22    $3,521.13
+7318  Carlin              Masako          232:42:25         $90.45   $21,048.34
+8388  Damon               Marcelino       145:56:41         $78.09   $11,396.82
+6994  Newcomb             Magaret         229:47:05         $29.50    $6,778.65
+1825  Mora                Lorrie          278:57:21         $55.12   $15,376.05
+9397  Milton              Loria           173:38:52         $43.64    $7,577.99
+1938  Feliciano           Lindy           121:52:41         $21.56    $2,627.69
+4416  Ivey                Lelah           170:10:12         $76.50   $13,018.01
+5706  Waite               Leandra         222:55:50         $67.68   $15,087.94
+2087  Ferrara-Breaux      Gisela          201:51:24         $86.11   $17,381.88
+9342  Moye                Georgie         115:13:18         $85.81    $9,887.17
+2173  Steffen             Fred            258:07:44         $38.09    $9,832.13
+5235  Romano              Danelle         208:00:41         $60.58   $12,601.33
+9129  Vega                Coleman         242:11:37         $86.90   $21,046.62
+4450  Denny               Angila          319:12:55         $22.47    $7,172.77
+6124  Feliciano           Alane           198:40:35         $18.86    $3,747.04
+
+Total Time Worked: 5228:45:36
+Total Pay: $279,179.64
